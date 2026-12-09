@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Grupo Pixel Norte</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body><header class="topo">
+  <a class="logo" href="index.html">Grupo Pixel Norte<span>.</span></a>
+  <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <nav class="menu">
+    <a class="" href="index.html">Início</a>
+    <a class="" href="sobre.html">Sobre</a>
+    <a class="" href="projetos.html">Projetos</a>
+    <a class="" href="galeria.html">Galeria</a>
+    <a class="ativo" href="contato.html">Contato</a>
+  </nav>
+</header>
+<main>
+  <section class="cabecalho-pagina">
+    <span class="etiqueta">FALE COM A GENTE</span>
+    <h1>Contato<span>.</span></h1>
+    <p>Entre em contato com o grupo ou envie uma mensagem pelo formulário.</p>
+  </section>
+  <section class="conteudo contato">
+    <div><small class="marcador">VAMOS CONVERSAR</small><h2>Tem alguma dúvida ou sugestão?</h2><p>Preencha o formulário ao lado. A mensagem será preparada no aplicativo de e-mail do seu dispositivo.</p><div class="dado"><small>E-MAIL</small><strong>Adicione o e-mail do grupo</strong></div><div class="dado"><small>ESCOLA</small><strong>ETEC Antônio Furlan</strong></div></div>
+    <form id="form-contato">
+      <label for="nome">Nome</label><input id="nome" required placeholder="Digite seu nome">
+      <label for="email">E-mail</label><input id="email" type="email" required placeholder="seuemail@exemplo.com">
+      <label for="assunto">Assunto</label><input id="assunto" required placeholder="Assunto da mensagem">
+      <label for="mensagem">Mensagem</label><textarea id="mensagem" rows="5" required placeholder="Escreva sua mensagem"></textarea>
+      <button class="botao" type="submit">Enviar mensagem <b>→</b></button>
+      <p class="ajuda">Configure o endereço de e-mail do grupo no arquivo js/script.js.</p>
+    </form>
+  </section>
+</main>
+<footer><strong>Grupo Pixel Norte<span>.</span></strong><span>Portfólio · Interface Web II</span></footer></body></html>
